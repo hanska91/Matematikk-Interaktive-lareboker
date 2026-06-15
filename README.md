@@ -6,6 +6,10 @@ Målet er å gjøre matematikk mer utforskende, praktisk og visuelt ved hjelp av
 
 Prosjektet er under utvikling og brukes som et digitalt verksted for å lage egne, programmerbare undervisningsressurser.
 
+Sponsing er frivillig støtte til videre utvikling av prosjektet.
+
+Det gir ikke automatisk krav på support, tilgang, spesialtilpasninger eller prioriterte leveranser.
+
 ---
 
 ## Innhold
