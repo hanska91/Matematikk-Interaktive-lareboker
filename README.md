@@ -13,9 +13,11 @@ Prosjektet er under utvikling og brukes som et digitalt verksted for å lage egn
 Repository-et inneholder foreløpig interaktive notebooks for flere matematikkfag og elevgrupper:
 
 - 1P
+- 1P-Y SR,HS og IM
 - 1T
 - 2P
 - 2P-Y
+- R1
 - R2
 - S1
 - S2
@@ -91,63 +93,6 @@ Over tid kan strukturen bli ryddet videre i mapper etter fag og tema.
 
 ---
 
-## Planlagt framtidig struktur
-
-På sikt kan prosjektet organiseres slik:
-
-```text
-Matematikk-Interaktive-lareboker/
-│
-├── README.md
-├── SECURITY.md
-├── requirements.txt
-├── .gitignore
-│
-├── 1P/
-│   └── Matematikkboka-1P-interaktiv.ipynb
-│
-├── 1T/
-│   └── Matematikkboka-1T-interaktiv.ipynb
-│
-├── 2P/
-│   └── Matematikkboka-2P-interaktiv.ipynb
-│
-├── 2P-Y/
-│   └── Matematikkboka-2P-Y-interaktiv.ipynb
-│
-├── R2/
-│   └── Matematikkboka-R2-interaktiv.ipynb
-│
-├── S1/
-│   └── Matematikkboka-S1-interaktiv.ipynb
-│
-├── S2/
-│   └── Matematikkboka-S2-interaktiv.ipynb
-│
-├── yrkesfag/
-│   ├── 1HS/
-│   ├── 1IM/
-│   └── 1SR/
-│
-├── fellesmoduler/
-│   ├── formattering.py
-│   ├── funksjoner.py
-│   ├── økonomi.py
-│   ├── statistikk.py
-│   └── plotting.py
-│
-├── maler/
-│   └── notebook-mal.ipynb
-│
-└── docs/
-    ├── installasjon.md
-    ├── pedagogisk-ide.md
-    └── struktur.md
-```
-
-Dette er en planlagt struktur, ikke nødvendigvis slik repoet er organisert akkurat nå.
-
----
 
 ## Pedagogisk mål
 
