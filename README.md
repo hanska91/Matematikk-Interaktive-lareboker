@@ -1,4 +1,27 @@
-# Matematikk – Interaktive Lærebøker
+Interaktive lærebøker i matematikk for videregående skole
+Dette depotet inneholder interaktive lærebøker, oppgaver og eksamensverktøy utviklet i Python og Jupyter Notebook.
+
+Ressursene er laget for elever og lærere i videregående skole. Elevene kan endre verdier, undersøke matematiske sammenhenger, tegne grafer og kontrollere beregninger direkte i læreboka.
+
+Fag og nivåer
+1P
+1P-Y
+2P
+2P-Y
+S1 og S2
+R1 og R2
+Teknologi
+Ressursene bruker blant annet:
+
+Python
+Jupyter Notebook
+NumPy
+pandas
+matplotlib
+SymPy
+ipywidgets
+Pedagogisk mål
+Målet er å gjøre matematikk mer utforskende, visuelt og praktisk. Programmeringen skal ikke erstatte matematisk forståelse, men gi elevene et verktøy for å oppdage mønstre, teste hypoteser og forstå sammenhengen mellom formler, tabeller og grafer.# Matematikk – Interaktive Lærebøker
 
 Dette repository-et inneholder interaktive matematikkressurser for videregående skole, laget med Python og Jupyter Notebook.
 
